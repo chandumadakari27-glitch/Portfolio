@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Chandan H K — Portfolio</title>
+
+  <style>
+    :root{
+      --bg:#f6f7fb;
+      --card:#fff;
+      --accent:#ff7a00;
+      --muted:#6b7280;
+      --dark:#0f1724;
+      --panel:#eef2f6;
+      --radius:16px;
+    }
+    *{box-sizing:border-box}
+    body{font-family:Inter, "Helvetica Neue", Arial, sans-serif;background:var(--bg);color:var(--dark);margin:0}
+    .wrap{max-width:1200px;margin:36px auto;padding:28px;display:grid;grid-template-columns:320px 1fr;gap:28px}
+    /* SIDEBAR */
+    .profile-card{background:var(--card);border-radius:var(--radius);padding:28px;box-shadow:0 8px 24px rgba(16,24,40,0.06)}
+    .avatar{width:140px;height:140px;border-radius:16px;overflow:hidden;margin:-80px auto 12px;border:8px solid var(--card);box-shadow:0 10px 30px rgba(16,24,40,0.06)}
+    .avatar img{width:100%;height:100%;object-fit:cover;display:block}
+    .name{text-align:center;font-size:20px;font-weight:700;margin-top:6px}
+    .role{text-align:center;color:var(--muted);margin-bottom:16px}
+    .socials{display:flex;gap:8px;justify-content:center;margin-bottom:16px}
+    .socials a{width:38px;height:38px;border-radius:10px;background:var(--panel);display:inline-flex;align-items:center;justify-content:center;text-decoration:none;color:var(--muted);font-weight:600}
+    .contact-list{background:var(--panel);padding:14px;border-radius:12px;margin-top:8px}
+    .contact-list p{margin:8px 0;font-size:14px;color:var(--dark)}
+    .download-btn{display:block;margin:14px auto 0;padding:10px 14px;background:linear-gradient(90deg,#ff8a2e,#ff5a6e);color:white;border-radius:10px;text-decoration:none;text-align:center;width:80%}
+    /* MAIN */
+    .main-col{display:flex;flex-direction:column;gap:18px}
+    .hero{background:var(--card);border-radius:var(--radius);padding:36px 36px 22px;display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:center;box-shadow:0 8px 24px rgba(16,24,40,0.06)}
+    .hero-left h1{font-size:36px;margin:0;line-height:1}
+    .hero-left .muted{color:var(--muted);font-weight:600;font-size:32px;display:block;margin-top:6px}
+    .hero-center{display:flex;align-items:center;justify-content:center;flex-direction:column}
+    .center-badge{position:relative;width:160px;height:160px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+    .center-badge img{width:130px;height:130px;border-radius:50%;object-fit:cover;box-shadow:0 10px 30px rgba(16,24,40,0.08)}
+    .badge-ring{position:absolute;inset:0;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+    .hero-right p{color:var(--dark);margin:0 0 10px}
+    .about-link{display:inline-block;padding:10px 12px;border-radius:20px;border:1px solid #e6e7ea;color:var(--muted);text-decoration:none;font-size:14px}
+    /* ABOUT / WHAT I DO */
+    .section{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:0 8px 24px rgba(16,24,40,0.06)}
+    .section h2{font-size:22px;margin:0 0 12px}
+    .grid-two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+    .service{background:var(--panel);padding:16px;border-radius:12px}
+    .service h4{margin:0 0 8px}
+    .service p{margin:0;color:var(--muted);font-size:14px;line-height:1.5}
+    /* SKILLS area */
+    .skills-list{display:flex;flex-wrap:wrap;gap:8px}
+    .skill{background:#fff;padding:8px 12px;border-radius:10px;border:1px solid #eef2f6;font-weight:600;color:var(--dark);font-size:13px}
+    /* Footer */
+    footer{margin-top:8px;text-align:center;color:var(--muted);font-size:14px}
+    /* responsive */
+    @media (max-width:980px){
+      .wrap{grid-template-columns:1fr;padding:18px}
+      .hero{grid-template-columns:1fr;text-align:center}
+      .hero-right{order:3}
+      .hero-left{order:1}
+      .hero-center{order:2}
+      .hero .hero-right{padding-top:8px}
+      .grid-two{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+
+  <div style="max-width:1200px;margin:0 auto;padding:24px 18px">
+    <!-- Top small header -->
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px">
+      <div style="font-weight:700;font-size:18px;color:var(--dark)">Chandan H K</div>
+      <div style="color:var(--muted)">3rd Year • Malnad College of Engineering • Batch 2023–2027</div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <!-- LEFT: profile card -->
+    <aside>
+      <div class="profile-card">
+        <div style="height:80px"></div> <!-- visual offset for avatar overlapping -->
+        <div class="avatar"><img src="chandan.jpg" alt="Chandan H K"></div>
+        <div class="name">Chandan H K</div>
+        <div class="role">B.E. Computer Science Engineering</div>
+
+        <div class="socials" aria-hidden="false">
+          <a href="#" title="GitHub">GH</a>
+          <a href="#" title="LinkedIn">in</a>
+          <a href="#" title="Twitter">tw</a>
+          <a href="#" title="Email">✉</a>
+        </div>
+
+        <div class="contact-list">
+          <p><strong>Phone</strong><br/>8618227650</p>
+          <p><strong>Email</strong><br/><a href="mailto:chandumadakari27@gmail.com" style="color:var(--dark);text-decoration:none">chandumadakari27@gmail.com</a></p>
+          <p><strong>Location</strong><br/>Hassan, Karnataka</p>
+        </div>
+       <a class="download-btn" href="Chandan.pdf" download="Chandan_HK_Resume.pdf">
+  Download Resume
+</a>
+      </div>
+    </aside>
+
+    <!-- RIGHT: main content -->
+    <main class="main-col">
+
+      <!-- HERO -->
+      <section class="hero">
+        <div class="hero-left">
+          <h1>Graphic<br/><span class="muted">Designer</span></h1>
+          <p style="color:var(--muted);margin-top:10px">AVAILABLE FOR WORK</p>
+          <p style="margin-top:14px;color:var(--muted)">Based in Hassan, Karnataka, specializing in clean UI design, engaging layouts, and modern web experiences.</p>
+        </div>
+
+        <div class="hero-center">
+          <div class="center-badge">
+            <img src="chandan.jpg" alt="Chandan">
+            <div class="badge-ring"></div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <p style="margin-bottom:12px">A proactive Computer Science engineering student focused on web development, data visualization, and practical problem solving.</p>
+          <a class="about-link" href="#about">About Me →</a>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section">
+        <h2>About Me</h2>
+        <p style="color:var(--muted);margin-bottom:12px">I’m a 3rd-year B.E. Computer Science student at Malnad College of Engineering (Batch 2023–2027). I build responsive websites, dashboards using Excel & Power BI, and backend logic in PHP. I enjoy hands-on projects and continuous learning.</p>
+
+        <h3 style="margin:14px 0 8px">What I do</h3>
+        <div class="grid-two">
+          <div class="service">
+            <h4>Web Development</h4>
+            <p>Build responsive interfaces with HTML, CSS and JavaScript; integrate backend logic using PHP and simple SQL.</p>
+          </div>
+          <div class="service">
+            <h4>Data Visualization</h4>
+            <p>Create dashboards and reports using Excel & Power BI to turn data into actionable insights.</p>
+          </div>
+          <div class="service">
+            <h4>UI / UX</h4>
+            <p>Design clean, usable layouts and interactions that improve the user experience across devices.</p>
+          </div>
+          <div class="service">
+            <h4>Collaboration</h4>
+            <p>Work effectively with teams using Git, clear communication and time management practices.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section">
+        <h2>Skills</h2>
+        <p style="color:var(--muted);margin-bottom:10px">Technical and professional skills I use daily.</p>
+
+        <div style="margin-bottom:12px">
+          <strong>Technical Skills</strong>
+          <div class="skills-list" style="margin-top:8px">
+            <div class="skill">Excel</div>
+            <div class="skill">Power BI</div>
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">PHP</div>
+            <div class="skill">SQL (Basics)</div>
+            <div class="skill">Git &amp; GitHub</div>
+            <div class="skill">Responsive Design</div>
+            <div class="skill">Data Visualization</div>
+          </div>
+        </div>
+
+        <div>
+          <strong>Professional Skills</strong>
+          <div class="skills-list" style="margin-top:8px">
+            <div class="skill">Communication</div>
+            <div class="skill">Team Collaboration</div>
+            <div class="skill">Problem Solving</div>
+            <div class="skill">Time Management</div>
+            <div class="skill">Adaptability</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section">
+        <h2>Projects</h2>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:12px">
+          <div style="flex:1;min-width:240px;background:var(--panel);padding:12px;border-radius:12px">
+            <strong>Portfolio Website</strong>
+            <p style="color:var(--muted);margin:6px 0 0">Responsive portfolio showcasing projects and contact form.</p>
+          </div>
+          <div style="flex:1;min-width:240px;background:var(--panel);padding:12px;border-radius:12px">
+            <strong>Attendance Dashboard</strong>
+            <p style="color:var(--muted);margin:6px 0 0">Interactive analytics built with Excel & Power BI.</p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <footer style="text-align:center;padding:18px 0;color:var(--muted)">
+    © <span id="year"></span> Chandan H K
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
